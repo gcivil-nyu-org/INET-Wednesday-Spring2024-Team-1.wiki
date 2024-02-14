@@ -19,5 +19,13 @@ Across all these user groups, our platform aims to provide a seamless experience
 Users should be able to create their profile/account in the app and log in. We created a story utilizing Google Auth to sign up and log in to the app. It will not be restricted to NYU staff and students as we need to access the activity data, which may be tracked on people's personal Google accounts.
 
 ## Spoonacular API implementation
-
+Inside the app, we will need:
+ * a recipe page;
+ * a home page; 
+ * search bars; 
+ * a shopping cart list;
+ * a user profile implementation;
+ 
+We created individual stories for all of these implementations to be worked on.
+ 
 ## Grocery Store API
