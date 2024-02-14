@@ -16,3 +16,10 @@ Goals: Find recipes suitable for family meals and manage meal planning efficient
 
 ## Persona 2: Admin
 # Epics
+
+## User Login/ Signup
+Users should be able to create their profile/account in the app and log in. We created a story utilizing Google Auth to sign up and log in to the app. It will not be restricted to NYU staff and students as we try to make it open source.
+
+## Spoonacular API implementation
+
+## Grocery Store API
