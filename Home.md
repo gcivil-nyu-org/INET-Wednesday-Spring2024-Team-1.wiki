@@ -34,6 +34,7 @@ As a user:
 * I should be able to create a grocery list;
 * I should be able to fetch my order status and order history;
 * I should be able to add and edit my cart;
+
 As an admin:
 * I should be able to fetch the created grocery list;
 * Update the order status;
