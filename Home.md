@@ -4,15 +4,12 @@ Welcome to the INET-Wednesday-Spring2024-Team-1 wiki!
 
 # User Personas
 ## Persona 1: Users
-### Working Professional
-Demographics: Age 30-50, working professional, limited time for cooking. Behavior: Seeks quick and easy recipes, values convenience in ingredient ordering, and prefers simple cooking instructions. Goals: Find recipes that can be prepared quickly, order ingredients efficiently, and streamline the cooking process.
-### Health-Conscious User
-Demographics: Age 25-40, health-conscious, fitness enthusiasts. Behavior: Actively tracks calorie intake and prefers recipes with nutritional information. Goals: Find recipes with detailed nutritional information, order ingredients with specific calorie counts, and monitor daily calorie intake. 
-### Food Explorer
-Demographics: Age 20-35, loves exploring diverse cuisines, enjoys cooking as a hobby. Behavior: Enjoys trying new recipes, looks for unique ingredients, and appreciates detailed cooking instructions. Goals: Discover recipes from various cultures, order authentic ingredients, and experiment with multiple flavors.
-### Budget-Friendly User
-Demographics: Age 30-45, parent with children, cost-conscious. Behavior: Budget-conscious, prefers economical ingredients
-Goals: Find recipes suitable for family meals and manage meal planning efficiently.
+Our project caters to a diverse set of users with varying needs and interests when it comes to cooking and meal planning. 
+* Working Professionals, aged 30-50, seek quick and easy recipes that can be prepared in a short amount of time, valuing the ability to order ingredients efficiently with just a few clicks. 
+* Health-Conscious Users, typically between the ages of 25-40, are fitness enthusiasts who actively track calories and macronutrients, preferring recipes with comprehensive nutritional information and the ability to order ingredients that match their dietary requirements.
+* Food Explorers, aged 20-35, are passionate about cooking as a hobby and love to explore diverse cuisines, enjoying trying new recipes, experimenting with unique ingredients, and appreciating detailed cooking instructions. 
+* Budget-Friendly Users, usually aged 30-45 and often parents with children, are cost-conscious and prefer recipes that use economical ingredients, aiming to find suitable recipes for family meals that can be prepared within their budget while streamlining the meal planning process. 
+Across all these user groups, our platform aims to provide a seamless experience for discovering recipes tailored to their specific needs and preferences, as well as enabling one-click ordering of the required ingredients, offering a comprehensive solution for both culinary exploration and practical meal planning.
 
 ## Persona 2: Admin
 # Epics
