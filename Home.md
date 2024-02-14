@@ -4,13 +4,13 @@ Welcome to the INET-Wednesday-Spring2024-Team-1 wiki!
 
 # User Personas
 ## Persona 1: Users
-### Working Professional:
+### Working Professional
 Demographics: Age 30-50, working professional, limited time for cooking. Behavior: Seeks quick and easy recipes, values convenience in ingredient ordering, and prefers simple cooking instructions. Goals: Find recipes that can be prepared quickly, order ingredients efficiently, and streamline the cooking process.
-### Health-Conscious User:
+### Health-Conscious User
 Demographics: Age 25-40, health-conscious, fitness enthusiasts. Behavior: Actively tracks calorie intake and prefers recipes with nutritional information. Goals: Find recipes with detailed nutritional information, order ingredients with specific calorie counts, and monitor daily calorie intake. 
-### Food Explorer: 
+### Food Explorer
 Demographics: Age 20-35, loves exploring diverse cuisines, enjoys cooking as a hobby. Behavior: Enjoys trying new recipes, looks for unique ingredients, and appreciates detailed cooking instructions. Goals: Discover recipes from various cultures, order authentic ingredients, and experiment with multiple flavors.
-### Budget-Friendly User:
+### Budget-Friendly User
 Demographics: Age 30-45, parent with children, cost-conscious. Behavior: Budget-conscious, prefers economical ingredients
 Goals: Find recipes suitable for family meals and manage meal planning efficiently.
 
