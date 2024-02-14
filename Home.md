@@ -38,4 +38,5 @@ As an admin:
 * I should be able to fetch the created grocery list;
 * Update the order status;
 * Manage the grocery store;
+
 The above functionalities need to be implemented as a part of this API. We need a database on the backend with all the ingredients the user requires—an admin page to monitor all user requests, update order status, and other admin functionalities.
