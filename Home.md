@@ -18,7 +18,7 @@ Goals: Find recipes suitable for family meals and manage meal planning efficient
 # Epics
 
 ## User Login/ Signup
-Users should be able to create their profile/account in the app and log in. We created a story utilizing Google Auth to sign up and log in to the app. It will not be restricted to NYU staff and students as we try to make it open source.
+Users should be able to create their profile/account in the app and log in. We created a story utilizing Google Auth to sign up and log in to the app. It will not be restricted to NYU staff and students as we need to access the activity data, which may be tracked on people's personal Google accounts.
 
 ## Spoonacular API implementation
 
