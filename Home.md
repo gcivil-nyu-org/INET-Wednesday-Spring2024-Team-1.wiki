@@ -13,6 +13,13 @@ Our project caters to diverse users with varying needs and interests regarding c
 Across all these user groups, our platform aims to provide a seamless experience for discovering recipes tailored to their specific needs and preferences. It enables one-click ordering of the required ingredients and offers a comprehensive solution for culinary exploration and practical meal planning.
 
 ## Persona 2: Admin
+
+The administrator is responsible for managing the grocery list, which includes all the ingredients required for the recipes available on Spoonacular. This involves creating and updating the list to ensure that it reflects the latest recipe requirements.
+
+Additionally, the administrator oversees the order management process. This includes reading and updating the status of orders placed by customers. The admin also monitors the stock of items in the store and updates it accordingly.
+
+In the event of outdated orders or items that are no longer available, the administrator has the authority to delete such orders or remove items from the stock. This ensures that the inventory remains accurate and up to date, preventing any discrepancies or issues with fulfilling customer orders.
+
 # Epics
 
 ## User Login/ Signup
