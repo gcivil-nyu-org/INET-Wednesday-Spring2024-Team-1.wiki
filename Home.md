@@ -30,6 +30,7 @@ We created individual stories for all of these implementations to be worked on.
 ## Grocery Store API
 
 We tried to find an open-source grocery store API for grocery stores. Hence, we decided to create our API to simulate the grocery store part of our app. 
+
 As a user:
 * I should be able to create a grocery list;
 * I should be able to fetch my order status and order history;
