@@ -20,11 +20,10 @@ Users should be able to create their profile/account in the app and log in. We c
 
 ## Spoonacular API implementation
 Inside the app, we will need:
- * a recipe page;
- * a home page; 
- * search bars; 
- * a shopping cart list;
- * a user profile implementation;
+ * a recipe page - which has the individual recipe details and the ingredients which the user can order from the store.
+ * a home page - where the user can see top recommended recipes based on his preferences.
+ * search bars - a search bar where the user can search  from the plethora of recipes.
+ * a shopping cart list - a shopping cart where the user can edit the quantity and can also delete the ingredients if he already has those items at home.
  
 We created individual stories for all of these implementations to be worked on.
  
