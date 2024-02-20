@@ -1,4 +1,4 @@
-![high level context](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-1/assets/54550550/e3d35fa0-5d58-4252-8e6e-d54a828e1f8a)
+![high level context](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-1/assets/60337745/a7c5799c-1777-4a04-927c-7d758406a572)
 
 # User Personas
 ## Persona 1: Users
