@@ -2,7 +2,7 @@
 
 
 # Activity Diagram
-## Activity Diagram for ingredients
+## Activity Diagram for fetching recipes
 
 
 
