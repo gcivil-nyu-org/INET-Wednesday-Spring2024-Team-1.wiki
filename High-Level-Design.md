@@ -8,6 +8,7 @@
 
 # Sequence Diagram
 ## Registration
+![Sequence Diagram for Registration](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-1/assets/60337745/1f0cf48e-3663-465f-ae3f-a65f1f0c5a56)
 
 ## Login
 
