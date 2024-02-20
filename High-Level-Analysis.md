@@ -23,7 +23,7 @@ In the event of outdated orders or items that are no longer available, the admin
 ## User Login/ Signup
 Users should be able to create their profile/account in the app and log in. We made a story utilizing Google Auth to sign up and log in to the app. It will not be restricted to NYU staff and students as we need to access the activity data, which may be tracked on people's personal Google accounts.
 
-## Spoonacular API implementation
+## Recipes, Ingredients and Menu Items
 Inside the app, we will need:
  * a recipe page - which has the individual recipe details and the ingredients the user can order from the store.
  * a home page - where the user can see top recommended recipes based on preferences.
@@ -32,7 +32,7 @@ Inside the app, we will need:
  
 We created individual stories for all of these implementations to be worked on.
  
-## Grocery Store API
+## Simulate Grocery Store
 
 We tried to find an open-source grocery store API for grocery stores. Hence, we decided to create our API to simulate the grocery store part of our app. 
 
