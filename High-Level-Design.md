@@ -1,9 +1,16 @@
-# Registration
+# Deployment Diagram
 
-# Login
 
-# Calories Tracker
+# Activity Diagram
 
-# Diet Page
 
-# Grocery store page
+# Sequence Diagram
+## Registration
+
+## Login
+
+## Calories Tracker
+
+## Diet Page
+
+## Grocery store page
