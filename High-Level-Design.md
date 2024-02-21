@@ -8,8 +8,11 @@
 ## Recipe Search Page
 ![Search Sequence diagram](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-1/assets/157057755/6f6daa5d-2ba7-4422-81db-de990471cf2d)
 
+## Grocery Store Page
+![image](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-1/assets/32234113/3f2e2d28-6fc1-4c02-80b9-94d807a9985b)
+
 ## User Profile / Dashboard
-![User Profile Sequence Diagram](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-1/assets/32234113/89311aa0-f366-4ecc-ba70-e6b3d41a8c9a)
+![image](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-1/assets/32234113/dd00be47-ab3c-4347-bd85-68b68362c06e)
 
 # Activity Diagram
 ![Activity Diagram](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-1/assets/60337745/8e928e27-9d61-4e3c-87e2-c8df38e54672)
