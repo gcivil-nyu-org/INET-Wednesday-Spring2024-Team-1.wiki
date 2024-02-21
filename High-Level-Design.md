@@ -20,3 +20,4 @@
 
 
 ## User Profile / Dashboard
+![User Profile Sequence Diagram](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-1/assets/32234113/89311aa0-f366-4ecc-ba70-e6b3d41a8c9a)
