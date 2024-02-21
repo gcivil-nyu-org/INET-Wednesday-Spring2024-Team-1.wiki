@@ -16,5 +16,7 @@
 
 
 ## Recipe Search Page
+![Search Sequence diagram](https://github.com/gcivil-nyu-org/INET-Wednesday-Spring2024-Team-1/assets/157057755/6f6daa5d-2ba7-4422-81db-de990471cf2d)
+
 
 ## User Profile / Dashboard
